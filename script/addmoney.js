@@ -15,8 +15,7 @@ document.getElementById('btn-add-money').addEventListener('click', function () {
 
     const addMoneyPin = getValueFromInput('add-money-pin');
     if (addMoneyPin === '4447') {
-        alert(`add money successfull
-        from ${bank} at ${new Date()}`);
+        alert(`add money successfull from ${bank} at ${new Date()}`);
         setBalance(newBalance);
         const history = document.getElementById('history-container');
         const newHistory = document.createElement('div');

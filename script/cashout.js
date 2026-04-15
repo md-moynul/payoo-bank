@@ -8,6 +8,7 @@ document.getElementById('btn-cashout').addEventListener('click', function () {
     const newBalance = currentBalance - Number(cashoutAmount);
     if (newBalance < 0) {
         alert('Invalid Amount')
+        return
     }
     console.log("new balance", newBalance);
     const cashoutPin = getValueFromInput('cashout-pin');

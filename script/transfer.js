@@ -7,6 +7,10 @@ document.getElementById('btn-transfer').addEventListener('click', function () {
     const transferAmount = getValueFromInput('transfer-amount');
     const currentBalance = balance();
     const newBalance = currentBalance - transferAmount;
+    if (newBalance < 0) {
+        alert('Invalid Amount')
+        return
+    }
     const pin = getValueFromInput('transfer-pin');
     if (pin === '4447') {
         alert(`Transfer Successfull to ${transferNumber}`);
